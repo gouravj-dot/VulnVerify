@@ -1,0 +1,6 @@
+{
+  "allowed_hosts": [
+    "example.com"
+  ],
+  "timeout_seconds": 5
+}

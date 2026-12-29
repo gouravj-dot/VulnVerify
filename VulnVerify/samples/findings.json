@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "id": "VV-001",
+      "type": "Missing Security Header",
+      "severity": "Low",
+      "url": "https://example.com/",
+      "description": "Example scanner observation: check whether recommended browser security headers are configured.",
+      "status": "Needs Validation"
+    },
+    {
+      "id": "VV-002",
+      "type": "Server Information Disclosure",
+      "severity": "Informational",
+      "url": "https://example.com/",
+      "description": "Example scanner observation: review whether the response exposes unnecessary server metadata.",
+      "status": "Needs Validation"
+    },
+    {
+      "id": "VV-003",
+      "type": "Reflected XSS",
+      "severity": "Medium",
+      "url": "https://example.com/search?q=test",
+      "description": "Example scanner observation only. VulnVerify MVP does not inject payloads or validate XSS.",
+      "status": "Needs Manual Review"
+    }
+  ]
+}
